@@ -1,0 +1,13 @@
+import api from './api'
+export const checkApiHealth = () => api.get('/health')
+export const register = (data) => api.post('/auth/register', data)
+export const login = (data) => api.post('/auth/login', data)
+export const listJobs = (params) => api.get('/jobs', { params })
+export const getJob = (id) => api.get(`/jobs/${id}`)
+export const applyToJob = (jobId) => api.post('/applications', { jobId })
+export const getProfile = () => api.get('/candidates/profile')
+export const updateProfile = (data) => api.put('/candidates/profile', data)
+export const myApplications = () => api.get('/applications/my')
+export const adminUsers = () => api.get('/admin/users')
+export const adminJobs = () => api.get('/admin/jobs')
+export const adminApplications = () => api.get('/admin/applications')

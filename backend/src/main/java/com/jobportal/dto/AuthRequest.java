@@ -1,0 +1,1 @@
+package com.jobportal.dto; import jakarta.validation.constraints.*; public record AuthRequest(@NotBlank String name,@NotBlank @Email String email,@NotBlank @Size(min=8,max=128) String password,String role){}

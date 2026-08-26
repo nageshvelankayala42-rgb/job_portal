@@ -1,0 +1,1 @@
+package com.jobportal.dto; import com.jobportal.entity.EmploymentType; import jakarta.validation.constraints.*; import java.math.BigDecimal; public record JobRequest(@NotBlank String title,@NotBlank String company,@NotBlank String location,@NotBlank String description,String skills,@PositiveOrZero BigDecimal salary,@NotNull EmploymentType employmentType){}

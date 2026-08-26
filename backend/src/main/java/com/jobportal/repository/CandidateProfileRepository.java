@@ -1,0 +1,1 @@
+package com.jobportal.repository; import com.jobportal.entity.*; import java.util.Optional; import org.springframework.data.jpa.repository.JpaRepository; public interface CandidateProfileRepository extends JpaRepository<CandidateProfile,Long>{ Optional<CandidateProfile> findByUser(User user); }
